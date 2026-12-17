@@ -1,13 +1,12 @@
 # Sukka's Ruleset - General Global Services
-# Last Updated: 2026-12-02T05:29:18.338Z
-# Size: 1278
+# Last Updated: 2026-12-17T15:29:00.347Z
+# Size: 1277
 #
 # This file contains rules for services that are NOT available inside the Mainland China.
 #
-# $content-hash-v1$:rahk51qdTtjPAaq7YC56GyaXlgGzMafCDCk9cB_GxC4$
+# $content-hash-v1$:OaVIRRrpAzGdxvxikcBp7PrBXkGq4fkqQYQ0jXz9igU$
 #########################################
 payload:
-- DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 - DOMAIN-SUFFIX,ac
 - DOMAIN-SUFFIX,ai
 - DOMAIN-SUFFIX,at
@@ -1276,12 +1275,12 @@ payload:
 - DOMAIN-SUFFIX,onepluscommunityserver.com
 - DOMAIN-SUFFIX,returnyoutubedislikeapi.com
 - DOMAIN-SUFFIX,certificate-transparency.org
-- DOMAIN-KEYWORD,google
 - DOMAIN-KEYWORD,blogspot
-- DOMAIN-KEYWORD,facebook
-- DOMAIN-KEYWORD,whatsapp
-- DOMAIN-KEYWORD,discord
-- DOMAIN-KEYWORD,sci-hub
 - DOMAIN-KEYWORD,browserleaks
+- DOMAIN-KEYWORD,discord
 - DOMAIN-KEYWORD,dropbox
+- DOMAIN-KEYWORD,facebook
+- DOMAIN-KEYWORD,google
 - DOMAIN-KEYWORD,pinterest
+- DOMAIN-KEYWORD,sci-hub
+- DOMAIN-KEYWORD,whatsapp
